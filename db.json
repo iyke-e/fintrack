@@ -1,0 +1,138 @@
+{
+  "user": {
+    "id": "u1",
+    "name": "John Doe",
+    "email": "john@example.com",
+    "currency": "USD",
+    "monthlyBudget": 2000,
+    "avatar": "https://placehold.co/100x100",
+    "joinedAt": "2025-01-10T08:00:00Z"
+  },
+  "categories": [
+    { "id": "c1", "name": "Food & Drinks", "icon": "🍔", "color": "#f87171" },
+    { "id": "c2", "name": "Transport", "icon": "🚌", "color": "#60a5fa" },
+    { "id": "c3", "name": "Shopping", "icon": "🛍️", "color": "#fbbf24" },
+    { "id": "c4", "name": "Health", "icon": "💊", "color": "#34d399" },
+    {
+      "id": "c5",
+      "name": "Bills & Utilities",
+      "icon": "💡",
+      "color": "#a78bfa"
+    },
+    { "id": "c6", "name": "Entertainment", "icon": "🎬", "color": "#f472b6" },
+    { "id": "c7", "name": "Savings", "icon": "💰", "color": "#10b981" }
+  ],
+  "transactions": [
+    {
+      "id": "t1",
+      "userId": "u1",
+      "type": "expense",
+      "amount": 15.5,
+      "categoryId": "c1",
+      "date": "2025-09-01T10:30:00Z",
+      "note": "Breakfast at cafe",
+      "paymentMethod": "Cash"
+    },
+    {
+      "id": "t2",
+      "userId": "u1",
+      "type": "expense",
+      "amount": 40,
+      "categoryId": "c2",
+      "date": "2025-09-01T15:20:00Z",
+      "note": "Taxi ride",
+      "paymentMethod": "Card"
+    },
+    {
+      "id": "t3",
+      "userId": "u1",
+      "type": "income",
+      "amount": 500,
+      "categoryId": "c7",
+      "date": "2025-09-03T09:00:00Z",
+      "note": "Freelance project",
+      "paymentMethod": "Bank Transfer"
+    },
+    {
+      "id": "t4",
+      "userId": "u1",
+      "type": "expense",
+      "amount": 120,
+      "categoryId": "c5",
+      "date": "2025-09-05T12:00:00Z",
+      "note": "Electricity bill",
+      "paymentMethod": "Card"
+    },
+    {
+      "id": "t5",
+      "userId": "u1",
+      "type": "expense",
+      "amount": 60,
+      "categoryId": "c3",
+      "date": "2025-09-07T14:00:00Z",
+      "note": "New shoes",
+      "paymentMethod": "Cash"
+    },
+    {
+      "id": "t6",
+      "userId": "u1",
+      "type": "expense",
+      "amount": 25,
+      "categoryId": "c6",
+      "date": "2025-09-10T20:00:00Z",
+      "note": "Movie night",
+      "paymentMethod": "Card"
+    }
+  ],
+  "recurringExpenses": [
+    {
+      "id": "r1",
+      "userId": "u1",
+      "name": "Netflix Subscription",
+      "amount": 12.99,
+      "categoryId": "c6",
+      "frequency": "monthly",
+      "nextDueDate": "2025-10-01"
+    },
+    {
+      "id": "r2",
+      "userId": "u1",
+      "name": "Gym Membership",
+      "amount": 45,
+      "categoryId": "c4",
+      "frequency": "monthly",
+      "nextDueDate": "2025-10-05"
+    }
+  ],
+  "stats": {
+    "thisMonth": {
+      "income": 500,
+      "expenses": 260.5,
+      "balance": 239.5,
+      "byCategory": [
+        { "categoryId": "c1", "total": 15.5 },
+        { "categoryId": "c2", "total": 40 },
+        { "categoryId": "c3", "total": 60 },
+        { "categoryId": "c5", "total": 120 },
+        { "categoryId": "c6", "total": 25 }
+      ]
+    },
+    "lastMonth": {
+      "income": 1200,
+      "expenses": 800,
+      "balance": 400
+    },
+    "weekly": [
+      { "week": "2025-W35", "income": 0, "expenses": 75.5 },
+      { "week": "2025-W36", "income": 500, "expenses": 185 }
+    ]
+  },
+  "dashboard": {
+    "recentTransactions": ["t6", "t5", "t4", "t3", "t2"],
+    "upcomingRecurring": ["r1", "r2"],
+    "budgetProgress": {
+      "spent": 260.5,
+      "budget": 2000
+    }
+  }
+}
